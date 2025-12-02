@@ -1,0 +1,8 @@
+[
+    { "id": 1, "name": "Laptop", "price": 1200, "category": "Electronics" },
+    { "id": 2, "name": "Headphones", "price": 150, "category": "Audio" },
+    { "id": 3, "name": "Coffee Mug", "price": 12, "category": "Kitchen" },
+    { "id": 4, "name": "Backpack", "price": 45, "category": "Travel" },
+    { "id": 5, "name": "Notebook", "price": 5, "category": "Stationery" },
+    { "id": 6, "name": "Water Bottle", "price": 20, "category": "Fitness" }
+]
